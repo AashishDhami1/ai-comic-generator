@@ -72,3 +72,18 @@ Before you can run this project locally, ensure you have the following installed
 ## 📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Images
+
+<img width="1909" height="805" alt="Story ScreenShot " src="https://github.com/user-attachments/assets/c8847681-e194-45c6-bafd-62e7389b73b9" />
+Story paltform where you can tell the story 
+
+<img width="1918" height="1025" alt="Comic2 " src="https://github.com/user-attachments/assets/ca477a42-b4a5-4025-9140-67435db40237" />
+<img width="1916" height="805" alt="Comic1" src="https://github.com/user-attachments/assets/15038014-f9f2-4377-a987-aebbbfb620cb" />
+Panel in which story is generated 
+
+
+## This project requires both CPU and GPU resources to run the models on your system. Since the models are free and open source, you can choose an image generation model that best suits your hardware. If you have a powerful CPU and GPU, you can use more advanced models that utilize larger amounts of RAM to generate higher-quality images. 
+
+
+
